@@ -1,0 +1,18 @@
+# Data
+data/
+
+# Model weights
+outputs/*.pt
+
+# HTML report (too large, generate locally with: python generate_report.py)
+report.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Claude Code
+.claude/
+train.log
