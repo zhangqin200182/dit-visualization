@@ -4,8 +4,6 @@ data/
 # Model weights
 outputs/*.pt
 
-# HTML report (too large, generate locally with: python generate_report.py)
-report.html
 
 # Python
 __pycache__/
